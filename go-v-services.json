@@ -1,0 +1,560 @@
+[
+ {
+  "service": "patents",
+  "title": "Patents",
+  "subtitle": "Full-text patent documents from national offices and bulk corpora.",
+  "source": "Google Patents / EPO / USPTO full-text patent corpora",
+  "licence": "Patent documents are public record; per-office terms apply",
+  "url": "https://patents.go-v.org/",
+  "records": 10753297
+ },
+ {
+  "service": "pubmed",
+  "title": "PubMed",
+  "subtitle": "MEDLINE citations from the NCBI PubMed baseline, with abstracts.",
+  "source": "NCBI PubMed baseline (MEDLINE citations)",
+  "licence": "NLM PubMed terms of use; abstracts as published",
+  "url": "https://pubmed.go-v.org/",
+  "records": 39984988
+ },
+ {
+  "service": "pmc",
+  "title": "PubMed Central full text",
+  "subtitle": "Open-access biomedical articles with abstracts and full text.",
+  "source": "PubMed Central Open Access Subset",
+  "licence": "Per-article PMC Open Access licence",
+  "url": "https://pmc.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "research",
+  "title": "Research",
+  "subtitle": "OpenAlex work metadata: titles, abstracts, venues and citation counts.",
+  "source": "OpenAlex works metadata",
+  "licence": "CC0 1.0 (OpenAlex)",
+  "url": "https://research.go-v.org/",
+  "records": 17069235
+ },
+ {
+  "service": "space",
+  "title": "Space",
+  "subtitle": "Launch records and satellite catalogue objects.",
+  "source": "GCAT launch catalogue (planet4589.org)",
+  "licence": "Public launch catalogue",
+  "url": "https://space.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "defense",
+  "title": "Defense",
+  "subtitle": "Defense contract awards and conventional-arms reporting.",
+  "source": "USASpending.gov / UNROCA",
+  "licence": "US federal public domain; UNROCA terms",
+  "url": "https://defense.go-v.org/",
+  "records": 43824451
+ },
+ {
+  "service": "interpol",
+  "title": "INTERPOL",
+  "subtitle": "Public INTERPOL notices with charges and requesting country.",
+  "source": "INTERPOL public notices",
+  "licence": "INTERPOL public data terms",
+  "url": "https://interpol.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "eas",
+  "title": "EAS alerts",
+  "subtitle": "Disaster alerts from GDACS with hazard, severity and affected country.",
+  "source": "GDACS",
+  "licence": "GDACS terms",
+  "url": "https://eas.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "passport",
+  "title": "Passport",
+  "subtitle": "Passport and identity-document lane. Per-country documents are not ingested; the lane records that measured gap.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://passport.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "git",
+  "title": "Git",
+  "subtitle": "Mirrored public repositories with owner, language and description.",
+  "source": "GitHub API mirror",
+  "licence": "",
+  "url": "https://git.go-v.org/",
+  "records": 54134469
+ },
+ {
+  "service": "rfc",
+  "title": "RFCs",
+  "subtitle": "Request for Comments series with full text and status metadata.",
+  "source": "RFC Editor",
+  "licence": "IETF Trust / RFC Editor terms",
+  "url": "https://rfc.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "hn",
+  "title": "HN",
+  "subtitle": "Hacker News stories and discussions via the public Algolia API.",
+  "source": "Hacker News (Algolia API)",
+  "licence": "",
+  "url": "https://hn.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "edgar",
+  "title": "EDGAR",
+  "subtitle": "SEC EDGAR full-text filings with company, form and accession.",
+  "source": "SEC EDGAR full-text filings",
+  "licence": "US federal public domain",
+  "url": "https://edgar.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "entity",
+  "title": "Entity",
+  "subtitle": "Resolved entities with identifiers and source notes.",
+  "source": "Entity resolution ledger",
+  "licence": "Source-specific; see description_source",
+  "url": "https://entity.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "arxiv",
+  "title": "arXiv",
+  "subtitle": "arXiv paper metadata and abstracts.",
+  "source": "arXiv metadata",
+  "licence": "Per-paper arXiv licence",
+  "url": "https://arxiv.go-v.org/",
+  "records": 3261655
+ },
+ {
+  "service": "drugs",
+  "title": "Drugs",
+  "subtitle": "ClinicalTrials.gov studies for drugs, biologics and devices. No dedicated medicines or drug-label corpus is present on disk.",
+  "source": "ClinicalTrials.gov (US NLM)",
+  "licence": "US NLM public data",
+  "url": "https://drugs.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "congress",
+  "title": "Congress",
+  "subtitle": "EU statute and legislation index from EUR-Lex. This is not a US Congress roll-call vote corpus.",
+  "source": "EUR-Lex statute index (EU)",
+  "licence": "EUR-Lex reuse terms",
+  "url": "https://congress.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "markets",
+  "title": "Markets",
+  "subtitle": "No exchange price corpus is present. Measured market-related indicators from the estate are shown with their upstream sources.",
+  "source": "World Bank GFDD / CM.MKT.LCAP.GD.ZS, B-READY 2025 and Eurostat",
+  "licence": "CC BY 4.0 (World Bank, Eurostat); B-READY terms",
+  "url": "https://markets.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "trademarks",
+  "title": "Trademarks",
+  "subtitle": "Trademark records with mark, owner, status and classes.",
+  "source": "USPTO trademark data",
+  "licence": "USPTO public data",
+  "url": "https://trademarks.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "trials",
+  "title": "Trials",
+  "subtitle": "ClinicalTrials.gov studies with status, phase, conditions and sponsor.",
+  "source": "ClinicalTrials.gov",
+  "licence": "US NLM public data",
+  "url": "https://trials.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "unvotes",
+  "title": "UN votes",
+  "subtitle": "Measured national voter-turnout series (QoG/IDEA). No UN roll-call vote corpus is present on disk.",
+  "source": "QoG Standard Dataset Jan 2026 (International IDEA turnout)",
+  "licence": "CC BY 4.0 (QoG); International IDEA turnout data",
+  "url": "https://unvotes.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "insider",
+  "title": "Insider",
+  "subtitle": "SEC Form 4 insider filings from the EDGAR current-filings feed.",
+  "source": "SEC EDGAR Form 4",
+  "licence": "",
+  "url": "https://insider.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "corpora",
+  "title": "Corpora",
+  "subtitle": "Measured corpus completeness: records, universe and coverage percent.",
+  "source": "Estate corpus completeness ledger",
+  "licence": "Per source",
+  "url": "https://corpora.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "matrix",
+  "title": "Matrix",
+  "subtitle": "Country-by-lane coverage matrix from the estate lane ledger.",
+  "source": "go-v.org estate lane matrix",
+  "licence": "Per source",
+  "url": "https://matrix.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "mdn",
+  "title": "MDN",
+  "subtitle": "MDN Web Docs pages with summary and documentation tags.",
+  "source": "MDN Web Docs",
+  "licence": "CC BY-SA 2.5+ (MDN)",
+  "url": "https://mdn.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "manifesto",
+  "title": "Manifesto",
+  "subtitle": "Measured claims ledger. No manifesto document is present on disk.",
+  "source": "go-v.org measured claims ledger (engine.db)",
+  "licence": "Per source claim",
+  "url": "https://manifesto.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "verify",
+  "title": "Verify",
+  "subtitle": "Entity contradiction ledger: conflicting values and their sources.",
+  "source": "Entity contradiction ledger",
+  "licence": "Per source",
+  "url": "https://verify.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "crosscheck",
+  "title": "Crosscheck",
+  "subtitle": "Cross-source contradiction ledger from the citation graph.",
+  "source": "Citegraph cross-source contradiction ledger",
+  "licence": "Per source",
+  "url": "https://crosscheck.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "repair",
+  "title": "Repair",
+  "subtitle": "iFixit repair guides with summary, category and steps.",
+  "source": "iFixit repair guides",
+  "licence": "CC BY-NC-SA 3.0 (iFixit)",
+  "url": "https://repair.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "rebuild",
+  "title": "Rebuild",
+  "subtitle": "Rebuild catalogue records with licence and source locator.",
+  "source": "Rebuild catalogue",
+  "licence": "Per item",
+  "url": "https://rebuild.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "codex",
+  "title": "Codex",
+  "subtitle": "Sourced claim codex from the encyclopedia claim corpus.",
+  "source": "Encyclopedia claim codex",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://codex.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "dictionary",
+  "title": "Dictionary",
+  "subtitle": "Wiktionary entries with definitions, source URL and licence.",
+  "source": "Wiktionary",
+  "licence": "Per entry (Wiktionary)",
+  "url": "https://dictionary.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "gutenberg",
+  "title": "Gutenberg",
+  "subtitle": "Project Gutenberg books with full text and source URL.",
+  "source": "Project Gutenberg",
+  "licence": "Public domain (per item)",
+  "url": "https://gutenberg.go-v.org/",
+  "records": 15833390
+ },
+ {
+  "service": "doi",
+  "title": "DOI",
+  "subtitle": "OpenAlex / Crossref DOI work metadata.",
+  "source": "OpenAlex work index / Crossref DOI metadata",
+  "licence": "CC0 1.0 (OpenAlex); Crossref terms",
+  "url": "https://doi.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "wikidata",
+  "title": "Wikidata",
+  "subtitle": "Wikidata labels and descriptions from the indexed suggest table.",
+  "source": "Wikidata labels and descriptions (suggest index)",
+  "licence": "CC0 1.0",
+  "url": "https://wikidata.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "sanctions",
+  "title": "Sanctions",
+  "subtitle": "UN, EU and US sanctions targets with aliases and programme ids.",
+  "source": "UN Security Council consolidated sanctions list",
+  "licence": "UN/EU/US public sanctions data",
+  "url": "https://sanctions.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "geo",
+  "title": "Geo",
+  "subtitle": "GeoNames places with coordinates, country and population.",
+  "source": "GeoNames",
+  "licence": "CC BY 4.0",
+  "url": "https://geo.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "infra",
+  "title": "Infra",
+  "subtitle": "Airports and route infrastructure with coordinates and sources.",
+  "source": "OurAirports / OpenFlights",
+  "licence": "Public domain",
+  "url": "https://infra.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "treaty",
+  "title": "Treaty",
+  "subtitle": "UN Treaty Collection records with parties and full text.",
+  "source": "UN Treaty Collection",
+  "licence": "UN terms of use",
+  "url": "https://treaty.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "health",
+  "title": "Health",
+  "subtitle": "WHO Global Health Observatory indicators by country and year.",
+  "source": "WHO Global Health Observatory",
+  "licence": "Per indicator",
+  "url": "https://health.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "education",
+  "title": "Education",
+  "subtitle": "Education indicator lane and measured corpus notes.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://education.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "food",
+  "title": "Food",
+  "subtitle": "FAOSTAT food production and food-security series.",
+  "source": "FAOSTAT",
+  "licence": "CC BY 4.0",
+  "url": "https://food.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "water",
+  "title": "Water",
+  "subtitle": "Water and sanitation indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://water.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "energy",
+  "title": "Energy",
+  "subtitle": "Energy access and capacity indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://energy.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "trade",
+  "title": "Trade",
+  "subtitle": "Trade and customs indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://trade.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "labor",
+  "title": "Labor",
+  "subtitle": "Labour and earnings indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://labor.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "finance",
+  "title": "Finance",
+  "subtitle": "Finance and public-debt indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://finance.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "business",
+  "title": "Business",
+  "subtitle": "Business environment and registration lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://business.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "tourism",
+  "title": "Tourism",
+  "subtitle": "Travel and tourism balance-of-payments lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://tourism.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "migration",
+  "title": "Migration",
+  "subtitle": "International migrant-stock indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://migration.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "remittances",
+  "title": "Remittances",
+  "subtitle": "Personal-transfer and remittance lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://remittances.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "conflict",
+  "title": "Conflict",
+  "subtitle": "Conflict and political-violence indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://conflict.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "arms",
+  "title": "Arms",
+  "subtitle": "Arms transfers and military-expenditure lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://arms.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "prison",
+  "title": "Prison",
+  "subtitle": "Prison population and justice indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://prison.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "investment",
+  "title": "Investment",
+  "subtitle": "Direct-investment balance lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://investment.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "connectivity",
+  "title": "Connectivity",
+  "subtitle": "Internet and telecommunications lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://connectivity.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "agriculture",
+  "title": "Agriculture",
+  "subtitle": "Agriculture and land-use indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://agriculture.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "environment",
+  "title": "Environment",
+  "subtitle": "Environment and climate indicator lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://environment.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "science",
+  "title": "Science",
+  "subtitle": "Research and science output lane.",
+  "source": "go-v.org estate lane ledger",
+  "licence": "Per source; see lane notes",
+  "url": "https://science.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "crime",
+  "title": "Crime",
+  "subtitle": "Police-recorded crime and national crime statistics.",
+  "source": "National crime statistics",
+  "licence": "Per source",
+  "url": "https://crime.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "housing",
+  "title": "Housing",
+  "subtitle": "Eurostat and OECD housing cost and price indicators.",
+  "source": "Eurostat / OECD housing indicators",
+  "licence": "Per source",
+  "url": "https://housing.go-v.org/",
+  "records": ""
+ },
+ {
+  "service": "budget",
+  "title": "Budget",
+  "subtitle": "IMF Government Finance Statistics budget series by country and year.",
+  "source": "IMF Government Finance Statistics",
+  "licence": "IMF terms of use; attribution required",
+  "url": "https://budget.go-v.org/",
+  "records": ""
+ }
+]
