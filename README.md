@@ -42,3 +42,5 @@ Owner: Anticloud FZ LLE — Lois-Kleinner Alpasan (ORCID 0009-0009-2233-6107).
 
 
 Zenodo DOI: https://doi.org/10.5281/zenodo.24624072
+
+Founder: [Lois-Kleinner Alpasan](https://go-v.org/lois-kleinner/) — Anticloud FZ LLE.
